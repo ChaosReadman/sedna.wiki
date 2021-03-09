@@ -1,0 +1,15 @@
+* UUID  
+put uuid.so to /usr/local/sedna/lib  
+
+=== XQuery Sample ===  
+
+`declare function se:uuid() as xs:string external;`  
+`let $a := se:uuid()`  
+
+`return`  
+`<result>`  
+`{$a}`  
+`</result>`  
+
+=== output ===  
+`<result>58e45af8-372e-4acc-95e9-191e2722617b</result>`  
