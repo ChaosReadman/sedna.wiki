@@ -3,8 +3,9 @@ sudo apt install libboost-all-dev
 cd to make folder  
 ~/sedna/examples/api/externalUUID  
 make  
- 
-put uuid.so to /usr/local/sedna/lib  
+
+sudo mkdir /usr/local/sedna/lib  
+cp uuid.so to /usr/local/sedna/lib  
 
 === XQuery Sample ===  
 
