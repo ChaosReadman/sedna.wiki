@@ -5,7 +5,7 @@ cd to make folder
 make  
 
 sudo mkdir /usr/local/sedna/lib  
-cp uuid.so to /usr/local/sedna/lib  
+cp uuid.so /usr/local/sedna/lib  
 
 === XQuery Sample ===  
 
