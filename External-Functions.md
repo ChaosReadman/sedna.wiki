@@ -1,8 +1,8 @@
 * UUID 
-sudo apt install libboost-all-dev
-cd to make folder
-~/sedna/examples/api/externalUUID
-make
+sudo apt install libboost-all-dev  
+cd to make folder  
+~/sedna/examples/api/externalUUID  
+make  
  
 put uuid.so to /usr/local/sedna/lib  
 
