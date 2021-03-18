@@ -28,5 +28,5 @@ export PATH=$PATH:/usr/local/sedna/bin
 
 
 Chmod to change folder access right  
-sudo chmod 777 /usr/local/sedna/cfg
-sudo chmod 777 /usr/local/sedna/data
+sudo chmod 777 /usr/local/sedna/cfg  
+sudo chmod 777 /usr/local/sedna/data  
