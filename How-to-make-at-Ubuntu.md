@@ -16,11 +16,11 @@ set install path
 >cmake .. -DCMAKE_INSTALL_PREFIX=/usr/local/sedna
 
 make and install
->make
->sudo make install
+>make  
+>sudo make install  
 
-Create C driver
->sudo make sedna_library
+Create C driver  
+>sudo make sedna_library  
 
 put environment variable path to .profile  
 ===.profile===  
