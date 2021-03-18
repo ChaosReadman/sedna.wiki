@@ -1,6 +1,6 @@
 == How to build and install on Ubuntu ==
 
->sudo apt-get install cmake cmake-gui
+>sudo apt-get install cmake cmake-gui  
 >sudo apt install build-essential gcc flex bison
 
 
