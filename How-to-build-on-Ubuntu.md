@@ -9,8 +9,8 @@ clone from git
 >cd SEDNA_SOURCES  
 
 create build path
->mkdir bld
->cd bld
+>mkdir bld  
+>cd bld  
 
 set install path
 >cmake .. -DCMAKE_INSTALL_PREFIX=/usr/local/sedna
