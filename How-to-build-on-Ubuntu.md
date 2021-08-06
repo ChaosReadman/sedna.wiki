@@ -5,8 +5,8 @@
 
 
 clone from git
->git clone 
->cd SEDNA_SOURCES 
+>git clone  
+>cd SEDNA_SOURCES  
 
 create build path
 >mkdir bld
